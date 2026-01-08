@@ -1,0 +1,57 @@
+{
+	"name": "prisma-model-property-transform",
+	"version": "0.1.0",
+	"description": "prisma-model-property-transform ",
+	"main": "dist/index.js",
+	"module": "dist/index.mjs",
+	"types": "dist/index.d.ts",
+	"bin": {
+		"prisma-transform": "./dist/index.js"
+	},
+	"files": [
+		"dist"
+	],
+	"scripts": {
+		"build": "tsup",
+		"dev": "ts-node src/cli/index.ts",
+		"test": "vitest",
+		"lint": "eslint .",
+		"lint:fix": "eslint src --ext ts,tsx --report-unused-disable-directives --max-warnings 0 --fix",
+		"lint:es": "eslint --ext .js,.jsx,.ts,.tsx src",
+		"lint:es:fix": "npm run lint:es -- --fix",
+		"lint:es:commit": "eslint --fix --color --rule 'no-console: error'",
+		"prepare": "husky"
+	},
+	"keywords": [],
+	"author": "Alexander Lvov",
+	"license": "MIT",
+	"type": "commonjs",
+	"devDependencies": {
+		"@eslint/js": "^9.39.1",
+		"@eslint/json": "^0.14.0",
+		"@eslint/markdown": "^7.5.1",
+		"@types/glob": "^8.1.0",
+		"@types/inquirer": "^9.0.9",
+		"@types/lodash": "^4.17.21",
+		"@types/node": "^24.10.1",
+		"@types/pluralize": "^0.0.33",
+		"@vitest/coverage-v8": "^4.0.14",
+		"eslint": "^9.39.1",
+		"globals": "^16.5.0",
+		"husky": "^9.1.7",
+		"lint-staged": "^16.2.7",
+		"prettier": "^3.6.2",
+		"ts-node": "^10.9.2",
+		"tsup": "^8.5.1",
+		"typescript": "^5.9.3",
+		"typescript-eslint": "^8.48.0",
+		"vitest": "^4.0.14"
+	},
+	"dependencies": {
+		"commander": "^14.0.2",
+		"glob": "^13.0.0",
+		"inquirer": "^13.1.0",
+		"lodash": "^4.17.21",
+		"pluralize": "^8.0.0"
+	}
+}
